@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.blend[0-9]*
+*.blend@
+blendcache_*/
+blender_assets.cats.txt~
+/build/
+/dist/
+*.stl
+/projects/**/renders/tmp/
+/blender/addons/*.zip

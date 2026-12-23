@@ -1,6 +1,6 @@
 # Maker
 
-Reusable Blender assets and tools for 3D-printed book nooks and puzzle boxes.
+Reusable Blender assets and tools for book nooks, decorative slipcases, clamshell boxes and puzzle boxes.
 
 Start with [Blender setup](docs/blender-setup.md) to register the asset library
 and generate a millimeter scene. Ordinary Git handles the source files.
@@ -10,11 +10,26 @@ and generate a millimeter scene. Ordinary Git handles the source files.
 | blender/libraries | Shared assets grouped by type |
 | blender/addons | Independently installable Blender extensions |
 | blender/scripts and blender/templates | Scene generators and starter files |
-| projects/book-nooks and projects/puzzle-boxes | Individual builds |
+| projects | Individual builds |
 | printing | Calibration results, slicer profiles and test pieces |
 | tools | Build, export and validation utilities |
 | tests | Checks that span projects |
 | docs | [Conventions](docs/conventions.md), [design](docs/design-guidelines.md) and [printing](docs/printing.md) |
+
+## Design direction
+
+The [vision](docs/vision.md) links the shared fabrication guides.
+Start with the [rail system](docs/shared/rail-system.md) and [joinery tests](docs/shared/joinery.md).
+
+| Architecture | Project directory |
+| --- | --- |
+| [Book nooks](docs/book-nooks/architecture.md) | [Book nooks](projects/book-nooks/) |
+| [Slipcases](docs/slipcases/architecture.md) | [Slipcases](projects/slipcases/) |
+| [Clamshell boxes](docs/clamshells/architecture.md) | Planned |
+| [Puzzle boxes](docs/puzzle-boxes/architecture.md) | [Puzzle boxes](projects/puzzle-boxes/) |
+
+Check the [decision log](docs/decisions.md) for open questions and the
+[roadmap](docs/roadmap.md) for the next prototype.
 
 ## Start a project
 

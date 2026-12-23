@@ -1,0 +1,11 @@
+{
+  "payload_width_height_depth": [92.6, 143.4, 111.6],
+  "board": 2.5,
+  "outer_wrap_with_glue": 0.6,
+  "slot_allowance": 0.4,
+  "inner_lip": 1.3,
+  "outer_lip": 2.4,
+  "side_clearance": 1.5,
+  "rear_clearance": 4.4,
+  "lining": 0.3
+}

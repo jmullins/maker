@@ -1,0 +1,10 @@
+{
+  "finished_mm": [101.6, 152.4, 127],
+  "volumes": 2,
+  "board_mm": 2.5,
+  "strip_width_mm": 10,
+  "pixel_pitch_mm": 16.67,
+  "fiber_mm": 1,
+  "magnet_mm": [5, 2],
+  "clearances_per_side_mm": [0.15, 0.25, 0.35]
+}

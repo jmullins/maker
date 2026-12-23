@@ -6,3 +6,6 @@ d118dd73-07ed-4035-b3a7-19e540b7df58:Geometry Nodes:Geometry Nodes
 8e23cdfc-6d60-482e-b4ec-7d7dc53e5b72:Materials:Materials
 74e3a9d1-1474-4328-87f3-72439d772748:Mechanisms:Mechanisms
 2f91ac4f-311e-440d-b5f7-3adcc6a0facd:Nature:Nature
+baa094a9-76e3-4ba7-be8b-47ee1f2dd829:Bookbinding:Bookbinding
+1b22bad4-d860-462f-aec7-ca56b3fcf014:Electronics:Electronics
+bb4a6db7-84a4-45ca-b678-bbd931ee83e7:Ornamentation:Ornamentation

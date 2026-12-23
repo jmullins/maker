@@ -2,7 +2,7 @@
 
 Use Blender 4.5 LTS as the initial baseline. In Preferences → File Paths →
 Asset Libraries, add the repository's `blender/libraries` directory as Maker.
-The catalog file defines seven categories. Assets appear after you mark
+The catalog file defines ten categories. Assets appear after you mark
 datablocks as assets, assign catalogs and save library files.
 
 From the repository root, generate and reopen a clean test scene on macOS.
